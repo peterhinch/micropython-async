@@ -955,7 +955,7 @@ is now deprecated. A queue class optimised for MicroPython is presented in
 [Ringbuf Queue](./DRIVERS.md#7-ringbuf-queue). A thread safe version is
 documented in [ThreadSafeQueue](./THREADING.md#22-threadsafequeue).
 
-The following documentation applies to `asyncio.queue`.
+The following documentation applies to `asyncio.Queue`.
 
 Constructor:  
 Optional arg `maxsize=0`. If zero, the queue can grow without limit subject to
