@@ -5,7 +5,8 @@
 
 # Code is based on Paul Sokolovsky's work.
 
-# Poposal for official implementation https://github.com/micropython/micropython/pull/19459
+# This module is deprecated. Firmware V1.30 introduced the functionally identical
+# asyncio.Queue which replaces it.
 
 import asyncio
 
