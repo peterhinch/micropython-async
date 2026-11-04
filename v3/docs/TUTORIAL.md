@@ -948,11 +948,14 @@ consumer to run in different contexts: for example where one runs in an
 interrupt service routine or on a different thread or core from the `asyncio`
 application. Such a queue is termed "thread safe".
 
-The `Queue` class is an unofficial implementation whose API is a subset of that
-of CPython's `asyncio.Queue`. Like `asyncio.Queue` this class is not thread
-safe. A queue class optimised for MicroPython is presented in
+The `asyncio.Queue` class is an official implementation whose API is a subset of
+that of CPython's `asyncio.Queue`. Neither class is thread safe. An older
+version `primitives.Queue` is functionally identical to the official version but
+is now deprecated. A queue class optimised for MicroPython is presented in
 [Ringbuf Queue](./DRIVERS.md#7-ringbuf-queue). A thread safe version is
 documented in [ThreadSafeQueue](./THREADING.md#22-threadsafequeue).
+
+The following documentation applies to `asyncio.queue`.
 
 Constructor:  
 Optional arg `maxsize=0`. If zero, the queue can grow without limit subject to
@@ -978,7 +981,9 @@ Asynchronous methods:
 
 ```python
 import asyncio
-from primitives import Queue
+from asyncio import Queue  # Official version
+# Older version
+# from primitives import Queue
 
 async def slow_process():
     await asyncio.sleep(2)
