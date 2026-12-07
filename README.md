@@ -19,6 +19,12 @@ threading and multi-core coding.
 
 ### [Go to V3 docs](./v3/README.md)
 
+Try the existing coroutine-gather demo to see completion, cancellation and a timeout (the green text is the expected transcript).
+
+Run it now, within your browser:
+
+[![Run now](https://env.now/badges/run-now.svg)](https://env.now/bash+python/gh/peterhinch/micropython-async?entrypoint=v3/as_demos/gather.py)
+
 # uasyncio version 2
 
 This is obsolete: code and docs have been removed.
